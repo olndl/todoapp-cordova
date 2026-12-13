@@ -12,6 +12,15 @@
                 App.router.replace('');
             })
             .start(document.getElementById('app'));
+
+        // android hardware back: close form, on the list - exit
+        document.addEventListener('backbutton', function () {
+            if (App.router.path()) {
+                history.back();
+            } else if (navigator.app) {
+                navigator.app.exitApp();
+            }
+        }, false);
     }
 
     // cordova.js is missing when www/ is opened as a plain page
