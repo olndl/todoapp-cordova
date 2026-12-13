@@ -1,6 +1,6 @@
 # Cordova TODO App
 
-Cordova version of my [Flutter todo app](https://github.com/olndl/todoapp). Plain HTML/CSS/JS, no frameworks and no build step.
+Cordova version of my [Flutter todo app](https://github.com/olndl/todoapp)
 
 ## Features
 - [x] Add, edit and delete tasks
