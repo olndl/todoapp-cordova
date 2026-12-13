@@ -5,9 +5,9 @@
   "description": "Todo app on Cordova",
   "private": true,
   "scripts": {
-    "browser": "cordova run browser",
-    "android": "cordova run android",
-    "ios": "cordova run ios"
+    "browser": "cordova prepare browser && cordova run browser",
+    "android": "cordova prepare android && cordova run android",
+    "ios": "cordova prepare ios && cordova run ios"
   },
   "keywords": [
     "ecosystem:cordova"
