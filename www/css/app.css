@@ -1,0 +1,77 @@
+:root {
+    --back-primary: #fcfaf1;
+    --back-secondary: #ffffff;
+    --back-elevated: #ffffff;
+
+    --color-red: #ff3b30;
+    --color-green: #34c759;
+    --color-blue: #007aff;
+    --color-grey: #8e8e93;
+    --color-grey-light: #d1d1d6;
+    --color-white: #ffffff;
+
+    --label-primary: #000000;
+    --label-secondary: rgba(0, 0, 0, .6);
+    --label-tertiary: rgba(0, 0, 0, .3);
+    --label-disable: rgba(0, 0, 0, .15);
+
+    --support-separator: rgba(0, 0, 0, .2);
+    --support-overlay: rgba(0, 0, 0, .06);
+
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --back-primary: #161618;
+        --back-secondary: #252528;
+        --back-elevated: #3c3c3f;
+
+        --label-primary: #ffffff;
+        --label-secondary: rgba(255, 255, 255, .6);
+        --label-tertiary: rgba(255, 255, 255, .4);
+        --label-disable: rgba(255, 255, 255, .15);
+
+        --support-separator: rgba(255, 255, 255, .2);
+        --support-overlay: rgba(0, 0, 0, .32);
+    }
+}
+
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+body {
+    background: var(--back-primary);
+    color: var(--label-primary);
+    font-family: -apple-system, BlinkMacSystemFont, Roboto, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 20px;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-text-size-adjust: 100%;
+}
+
+button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+}
+
+input, textarea, select {
+    font: inherit;
+    color: inherit;
+    -webkit-user-select: text;
+    user-select: text;
+}
