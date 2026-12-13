@@ -32,7 +32,6 @@
                         '<div class="todo-text">' + priorityIcon(todo) + esc(todo.text) + '</div>' +
                         deadline +
                     '</div>' +
-                    '<button class="icon-btn" data-action="info"><i class="ic ic-info"></i></button>' +
                 '</div>' +
             '</li>';
     }
@@ -74,9 +73,6 @@
                     break;
                 case 'edit':
                     App.router.go('edit/' + id);
-                    break;
-                case 'info':
-                    App.router.go('todo/' + id);
                     break;
                 case 'add':
                     App.router.go('new');

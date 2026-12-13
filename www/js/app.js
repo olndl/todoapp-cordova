@@ -6,6 +6,8 @@
 
         App.router
             .on('', App.views.list)
+            .on('new', App.views.form)
+            .on('edit/:id', App.views.form)
             .otherwise(function () {
                 App.router.replace('');
             })

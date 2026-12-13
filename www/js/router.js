@@ -1,7 +1,7 @@
 (function (App) {
     'use strict';
 
-    // tiny hash router: #/  #/new  #/edit/<id>  #/todo/<id>
+    // tiny hash router: #/  #/new  #/edit/<id>
     var routes = [];
     var fallback = null;
     var root = null;
