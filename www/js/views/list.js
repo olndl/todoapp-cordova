@@ -43,6 +43,7 @@
                     '<h1 class="list-title">' + t('title') + '</h1>' +
                     '<div class="list-subtitle">' +
                         '<span class="done-count"></span>' +
+                        '<button class="icon-btn eye-btn" data-action="toggle-done"><i class="ic"></i></button>' +
                     '</div>' +
                 '</header>' +
                 '<section class="card">' +
@@ -54,10 +55,17 @@
         var screen = root.firstElementChild;
         var listEl = screen.querySelector('.todo-list');
         var countEl = screen.querySelector('.done-count');
+        var eyeIcon = screen.querySelector('.eye-btn .ic');
 
         function render() {
-            listEl.innerHTML = App.store.all().map(itemHtml).join('');
+            var showDone = App.storage.get('show_done', true);
+            var todos = App.store.all().filter(function (todo) {
+                return showDone || !todo.done;
+            });
+
+            listEl.innerHTML = todos.map(itemHtml).join('');
             countEl.textContent = t('subtitle') + ' ' + App.store.countDone();
+            eyeIcon.className = 'ic ' + (showDone ? 'ic-eye-off' : 'ic-eye');
         }
 
         screen.addEventListener('click', function (e) {
@@ -73,6 +81,10 @@
                     break;
                 case 'edit':
                     App.router.go('edit/' + id);
+                    break;
+                case 'toggle-done':
+                    App.storage.set('show_done', !App.storage.get('show_done', true));
+                    render();
                     break;
                 case 'add':
                     App.router.go('new');

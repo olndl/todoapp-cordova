@@ -135,6 +135,10 @@ input, textarea, select {
     overflow: hidden;
 }
 
+.eye-btn {
+    color: var(--color-blue);
+}
+
 .todo-list {
     list-style: none;
     margin: 0;
