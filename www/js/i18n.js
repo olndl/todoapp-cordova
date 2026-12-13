@@ -6,55 +6,31 @@
             appName: 'Сделано',
             title: 'Мои дела',
             subtitle: 'Выполнено —',
-            deletedTask: 'Удалено',
-            undo: 'Отменить',
             save: 'СОХРАНИТЬ',
             hintMessage: 'Что нужно сделать...',
             priority: 'Важность',
             completeDate: 'Сделать до',
             delete: 'Удалить',
-            todoView: 'Запись',
-            task: 'Дело',
-            createdAt: 'Создано',
-            changedAt: 'Изменено',
-            deadline: 'Срок',
-            newShortTodo: 'Новое',
-            withoutDeadline: 'Нет',
             low: 'Низкий',
             basic: 'Нет',
             important: 'Высокий',
             emptyInput: 'Ошибка: - пустой ввод',
-            cancel: 'Отменить',
-            deleteConfirm: 'Удалить?',
-            notFound: 'Страница не найдена',
-            toList: 'К списку'
+            deleteConfirm: 'Удалить?'
         },
         en: {
             appName: 'Done',
             title: 'My tasks',
             subtitle: 'Completed —',
-            deletedTask: 'Deleted',
-            undo: 'Undo',
             save: 'SAVE',
             hintMessage: 'What need to do...',
             priority: 'Priority',
             completeDate: 'Complete by',
             delete: 'Delete',
-            todoView: 'TASK',
-            task: 'Task',
-            createdAt: 'Created at',
-            changedAt: 'Changed at',
-            deadline: 'Deadline',
-            newShortTodo: 'New',
-            withoutDeadline: 'Without deadline',
             low: 'Low',
             basic: 'Basic',
             important: 'Important',
             emptyInput: 'Error: - message is empty',
-            cancel: 'Cancel',
-            deleteConfirm: 'Delete?',
-            notFound: 'Page not found',
-            toList: 'Back to list'
+            deleteConfirm: 'Delete?'
         }
     };
 
@@ -77,16 +53,6 @@
                 day: 'numeric',
                 month: 'long',
                 year: 'numeric'
-            });
-        },
-
-        formatDateTime: function (ms) {
-            return new Date(ms).toLocaleString(locale, {
-                day: 'numeric',
-                month: 'long',
-                year: 'numeric',
-                hour: '2-digit',
-                minute: '2-digit'
             });
         }
     };
