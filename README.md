@@ -13,6 +13,10 @@ Cordova version of my [Flutter todo app](https://github.com/olndl/todoapp)
 - [x] Night theme (follows the system)
 - [x] Android back button
 
+## Plans
+- [ ] Import the project into Monaca Cloud IDE and run it there
+- [ ] Build Android/iOS with Monaca
+
 ## Screenshots
 
 <img src="screenshots/list.png" width="32%"> <img src="screenshots/edit.png" width="32%"> <img src="screenshots/new.png" width="32%">
@@ -27,7 +31,7 @@ npm run android   # needs Android SDK
 npm run ios       # needs Xcode
 ```
 
-The `www` folder can also be imported into Monaca as is.
+The `www` folder can be imported into Monaca as is.
 
 ## Structure
 
