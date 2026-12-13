@@ -2,6 +2,8 @@
 
 Cordova version of my [Flutter todo app](https://github.com/olndl/todoapp)
 
+A simple todo list built with Apache Cordova. Same screens, colors and icons as the Flutter version, but written in plain HTML, CSS and JavaScript. Works offline, all tasks are stored on the device.
+
 ## Features
 - [x] Add, edit and delete tasks
 - [x] Priority: none / low / !! high
@@ -14,12 +16,13 @@ Cordova version of my [Flutter todo app](https://github.com/olndl/todoapp)
 - [x] Android back button
 
 ## Plans
-- [ ] Import the project into Monaca Cloud IDE and run it there
-- [ ] Build Android/iOS with Monaca
+- [ ] 🚧 Monaca (in progress): import the project into Monaca Cloud IDE, run and build Android/iOS there
 
 ## Screenshots
 
-<img src="screenshots/list.png" width="32%"> <img src="screenshots/edit.png" width="32%"> <img src="screenshots/new.png" width="32%">
+| Task list | Edit task | New task |
+|:---:|:---:|:---:|
+| <img src="screenshots/list.png" width="260"> | <img src="screenshots/edit.png" width="260"> | <img src="screenshots/new.png" width="260"> |
 
 ## Run
 
