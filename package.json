@@ -15,9 +15,9 @@
   "author": "olndl",
   "devDependencies": {
     "cordova": "^13.0.0",
-    "cordova-android": "^15.1.0",
+    "cordova-android": "^15.0.0",
     "cordova-browser": "^7.0.0",
-    "cordova-ios": "^8.2.0"
+    "cordova-ios": "^8.0.0"
   },
   "cordova": {
     "platforms": [
