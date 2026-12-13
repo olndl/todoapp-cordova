@@ -13,6 +13,10 @@ Cordova version of my [Flutter todo app](https://github.com/olndl/todoapp)
 - [x] Night theme (follows the system)
 - [x] Android back button
 
+## Screenshots
+
+<img src="screenshots/list.png" width="32%"> <img src="screenshots/edit.png" width="32%"> <img src="screenshots/new.png" width="32%">
+
 ## Run
 
 ```bash
@@ -22,8 +26,6 @@ npm run browser   # in the browser
 npm run android   # needs Android SDK
 npm run ios       # needs Xcode
 ```
-
-Or just open `www/index.html` in a browser.
 
 The `www` folder can also be imported into Monaca as is.
 
