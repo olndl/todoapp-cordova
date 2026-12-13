@@ -2,7 +2,14 @@
     'use strict';
 
     function start() {
-        document.getElementById('app').textContent = 'Done';
+        App.store.init();
+
+        App.router
+            .on('', App.views.list)
+            .otherwise(function () {
+                App.router.replace('');
+            })
+            .start(document.getElementById('app'));
     }
 
     // cordova.js is missing when www/ is opened as a plain page
